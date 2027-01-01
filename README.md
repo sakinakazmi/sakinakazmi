@@ -1,9 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
   <img src="assets/header-light.png" width="100%" alt="I build web products end to end, and the AI inside them. Sakina Abbas, full-stack developer, BitSmiths Studio.">
 </picture>
-
-<br>
+</p>
 
 I'm a full-stack developer at **BitSmiths Studio** and a Data Science student at **COMSATS University Islamabad**. I take products from the first screen to the running server: the interface, the API, the database, and the AI features on top.
 
