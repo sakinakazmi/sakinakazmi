@@ -49,10 +49,10 @@ Small enough for a free server: under 400 MB of memory, with no GPU.
 
 ## What I work with
 
-| | |
-| :-- | :-- |
-| **Interface** | Next.js, React, TypeScript, JavaScript |
-| **API** | Node.js, Express, Python, FastAPI, Django |
-| **Data** | PostgreSQL, Supabase, MongoDB |
-| **AI** | LLM APIs, answers from your own documents (RAG), natural language processing |
-| **Delivery** | Docker, Jenkins, Kubernetes, Prometheus, Grafana |
+<table>
+  <tr><td><b>Interface</b></td><td>Next.js, React, TypeScript, JavaScript</td></tr>
+  <tr><td><b>API</b></td><td>Node.js, Express, Python, FastAPI, Django</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL, Supabase, MongoDB</td></tr>
+  <tr><td><b>AI</b></td><td>LLM APIs, answers from your own documents (RAG), natural language processing</td></tr>
+  <tr><td><b>Delivery</b></td><td>Docker, Jenkins, Kubernetes, Prometheus, Grafana</td></tr>
+</table>
